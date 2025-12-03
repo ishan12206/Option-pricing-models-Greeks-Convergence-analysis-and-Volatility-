@@ -1,0 +1,2 @@
+# Option-pricing-models-Greeks-Convergence-analysis-and-Volatility-
+In this project, I have coded various models of option pricing such as Cox-Ross-Rubenstein (CRR) model, Black Scholes Model and Monte-Carlo methods. I have also analyzed the convergence of CRR to BS and convergence of Monte Carlo with and without variance controls. I have also done a short analysis of implied volatility and volatility smiles.
